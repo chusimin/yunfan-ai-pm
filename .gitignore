@@ -1,0 +1,23 @@
+node_modules/
+dist/
+*.sqlite*
+.DS_Store
+.env*
+
+# Local notes, secrets, test data and system files
+README.local.md
+*.keychain*
+*.pem
+*.key
+*.p12
+*.db
+*.db-*
+*.log
+*.local
+*.app/
+*.dmg
+*.zip
+src/extract-pdf
+__pycache__/
+*.pyc
+coverage/

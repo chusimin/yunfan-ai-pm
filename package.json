@@ -1,0 +1,51 @@
+{
+  "name": "yunfan-ai-pm",
+  "version": "0.1.0",
+  "description": "云帆 AI PM",
+  "private": true,
+  "main": "src/main.cjs",
+  "scripts": {
+    "build:workbench": "node build.mjs --workbench",
+    "test:workbench": "electron tests/vault-desktop.cjs 'dist/云帆 AI PM - PRD 工作台.app' && electron tests/docs-desktop.cjs 'dist/云帆 AI PM - PRD 工作台.app' && electron tests/desktop.cjs 'dist/云帆 AI PM - PRD 工作台.app' && node tests/launch.mjs 'dist/云帆 AI PM - PRD 工作台.app'",
+    "build:review": "node build.mjs --review",
+    "test:review": "electron tests/desktop.cjs 'dist/云帆 AI PM - PRD 评审.app' && node tests/launch.mjs 'dist/云帆 AI PM - PRD 评审.app'",
+    "build:connection": "node build.mjs --connection",
+    "test:connection": "electron tests/desktop.cjs 'dist/云帆 AI PM - 连接修复.app' && node tests/launch.mjs 'dist/云帆 AI PM - 连接修复.app'",
+    "build:prd": "node build.mjs --prd",
+    "test:prd": "electron tests/desktop.cjs 'dist/云帆 AI PM - 标准 PRD.app' && node tests/launch.mjs 'dist/云帆 AI PM - 标准 PRD.app'",
+    "build:studio": "node build.mjs --studio",
+    "test:studio": "electron tests/desktop.cjs 'dist/云帆 AI PM - 项目助手.app' && node tests/launch.mjs 'dist/云帆 AI PM - 项目助手.app'",
+    "build:docs": "node build.mjs --docs",
+    "test:docs": "electron tests/desktop.cjs 'dist/云帆 AI PM - 文档助手.app' && node tests/launch.mjs 'dist/云帆 AI PM - 文档助手.app'",
+    "build:memory": "node build.mjs --memory",
+    "test:memory": "electron tests/desktop.cjs 'dist/云帆 AI PM - 记忆预览.app' && node tests/launch.mjs 'dist/云帆 AI PM - 记忆预览.app'",
+    "build:skills": "node build.mjs --preview",
+    "test:skills": "electron tests/desktop.cjs 'dist/云帆 AI PM - Skill 预览.app' && node tests/launch.mjs 'dist/云帆 AI PM - Skill 预览.app'",
+    "start": "electron .",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node build.mjs",
+    "test:desktop": "electron tests/desktop.cjs",
+    "test:bundle": "electron tests/desktop.cjs \"dist/云帆 AI PM.app\""
+  },
+  "dependencies": {
+    "@deepseek-ai/cordis": "4.3.0",
+    "@deepseek-ai/cordis-plugin-timer": "1.4.0",
+    "@deepseek-ai/dsh-agent": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-agent-loop": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-llm": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-session": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-session-data": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-session-projection": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-session-store": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-skill": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-system-prompt": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-tool-registry-native": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-tools": "0.4.0-rc.1",
+    "undici": "7.30.5"
+  },
+  "devDependencies": {
+    "electron": "45.5.0",
+    "prettier": "3.7.4"
+  },
+  "productName": "云帆 AI PM"
+}
